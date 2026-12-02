@@ -3,16 +3,16 @@ module github.com/bborbe/agent-gemini
 go 1.27.4
 
 require (
-	github.com/bborbe/agent v0.149.0
+	github.com/bborbe/agent v0.150.0
 	github.com/bborbe/cqrs v0.6.18
 	github.com/bborbe/errors v1.7.1
 	github.com/bborbe/kafka v1.30.4
 	github.com/bborbe/sentry v1.11.1
 	github.com/bborbe/service v1.12.2
 	github.com/bborbe/time v1.27.30
-	github.com/bborbe/vault-cli v0.200.6
+	github.com/bborbe/vault-cli v0.203.1
 	github.com/golang/glog v1.2.5
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/prometheus/client_golang v1.25.0
 	google.golang.org/genai v1.79.1
@@ -24,13 +24,13 @@ require (
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
 	github.com/IBM/sarama v1.62.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/bborbe/argument/v2 v2.13.13 // indirect
+	github.com/bborbe/argument/v2 v2.13.14 // indirect
 	github.com/bborbe/collection v1.21.9 // indirect
-	github.com/bborbe/http v1.28.1 // indirect
-	github.com/bborbe/k8s v1.16.2 // indirect
+	github.com/bborbe/http v1.28.2 // indirect
+	github.com/bborbe/k8s v1.17.0 // indirect
 	github.com/bborbe/kv v1.21.31 // indirect
 	github.com/bborbe/log v1.7.10 // indirect
-	github.com/bborbe/math v1.4.21 // indirect
+	github.com/bborbe/math v1.4.22 // indirect
 	github.com/bborbe/metrics v0.6.15 // indirect
 	github.com/bborbe/parse v1.12.9 // indirect
 	github.com/bborbe/run v1.13.0 // indirect
@@ -47,18 +47,18 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-openapi/jsonpointer v1.0.3 // indirect
 	github.com/go-openapi/jsonreference v1.0.3 // indirect
-	github.com/go-openapi/swag/conv v0.29.2 // indirect
-	github.com/go-openapi/swag/jsonutils v0.29.2 // indirect
-	github.com/go-openapi/swag/pools v0.29.2 // indirect
-	github.com/go-openapi/swag/typeutils v0.29.2 // indirect
+	github.com/go-openapi/swag/conv v0.29.3 // indirect
+	github.com/go-openapi/swag/jsonutils v0.29.3 // indirect
+	github.com/go-openapi/swag/pools v0.29.3 // indirect
+	github.com/go-openapi/swag/typeutils v0.29.3 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
 	github.com/google/s2a-go v0.1.11 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/googleapis/enterprise-certificate-proxy v0.3.25 // indirect
-	github.com/googleapis/gax-go/v2 v2.27.0 // indirect
+	github.com/googleapis/enterprise-certificate-proxy v0.3.26 // indirect
+	github.com/googleapis/gax-go/v2 v2.27.1 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
 	github.com/hashicorp/go-uuid v1.0.4 // indirect
@@ -99,7 +99,7 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/api v0.317.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261201194521-28d205f37f71 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
