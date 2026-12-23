@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- docs: use the new agent-gemini checkout path in the README
+
 ## v0.3.5
 
 - chore: update go module dependencies
