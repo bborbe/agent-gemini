@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- refactor: switch vault domain types from github.com/bborbe/vault-cli/pkg/domain to github.com/bborbe/vault/pkg/domain
+
 ## v0.3.7
 
 - fix: derive the `hack/build-job.yaml` `vendor` init container's Go image from the built ref's `go.mod` `go` directive (`hack/build-cluster.sh` renders `golang:<directive>`), and bump the template's fallback pin to `golang:1.27.5` to match `go.mod` — a Go bump no longer leaves the build job behind
